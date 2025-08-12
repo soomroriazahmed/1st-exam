@@ -1,0 +1,25 @@
+.lab{
+    /*margin-top: 100px;*/
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    align-content: center;
+    }
+    .lok{
+        font-size:large;
+    }
+    .map{
+        background-color: aquamarine;
+        height: 50px;
+        width: 1800px;
+        justify-content: space-evenly;
+        display: flex;
+        border: ;
+        
+    } 
+    
+    .nap{
+        display: flex;
+        justify-content: space-evenly;
+    }
+
